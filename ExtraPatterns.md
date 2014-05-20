@@ -1,0 +1,1 @@
+Place here your contributions to `acoc`. You can paste straight from your configuration file.
