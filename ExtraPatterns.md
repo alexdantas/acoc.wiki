@@ -1,6 +1,8 @@
 Place here your contributions to `acoc`. You can paste straight from your configuration file.
 
 ###mount
+
+This adds some more color than the *mount* options in the readme do.
 ````
 [mount]
 /^(.*) on (.*) (type) (.*) (\(.*\))/  cyan,blue+bold,magenta,green,red+bold
